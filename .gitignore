@@ -1,0 +1,12 @@
+# Local dev / preview tooling (not needed for hosting)
+.claude/
+serve.py
+
+# Raw camera / WhatsApp originals — clean, renamed copies are committed instead
+WhatsApp Image*
+435803.jpg
+436040.jpg
+20260705_183814.jpg
+
+# OS cruft
+.DS_Store
